@@ -22,6 +22,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Test scraper
+        run: python -m unittest discover -s tests
+
       - name: Discover and score leads
         env:
           SCRAPER_TIMEOUT: "12"
