@@ -1,0 +1,44 @@
+name: Refresh B2B lead pipeline
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Discover and score leads
+        env:
+          SCRAPER_TIMEOUT: "12"
+        run: |
+          python src/scraper.py --output data/leads.raw.json
+          python src/scorer.py --input data/leads.raw.json --output data/leads.json
+          python src/drafter.py --input data/leads.json --output data/leads.json
+
+      - name: Commit lead updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/leads.json data/leads.raw.json
+          if ! git diff --cached --quiet; then
+            git diff --cached --stat
+            git commit -m "chore: refresh lead pipeline data"
+            git push
+          else
+            echo "No lead data changes."
+          fi

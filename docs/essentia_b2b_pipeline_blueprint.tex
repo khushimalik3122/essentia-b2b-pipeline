@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\title{Automated B2B Client Lead Generation \& Analytics Pipeline}
+\author{Prepared by Khushi Malik}
+\date{December 2026}
+\begin{document}
+\maketitle
+\section*{Executive Summary}
+Essentia.dev currently relies primarily on referrals for new clients. This blueprint presents a 100\% GitHub-native, modular B2B pipeline that discovers high-intent startups, detects buying signals such as Python, Elixir, AWS, and AI/ML hiring, scores leads, tracks outreach analytics, and renders a live TypeScript dashboard on GitHub Pages.
+
+\section{Why and How}
+The pipeline replaces referral-only growth with signal-first discovery:
+\begin{enumerate}
+\item Collect public startup and hiring signals with Python.
+\item Score each company from 0 to 100 based on stack and growth fit.
+\item Enrich decision-maker information through public pages or CSV imports.
+\item Track outreach, replies, meetings, and funnel metrics.
+\end{enumerate}
+
+\section{System Architecture}
+\begin{center}
+\begin{tikzpicture}[node distance=12mm and 10mm, >=Latex,
+box/.style={draw=blue!50,rounded corners,minimum width=30mm,minimum height=12mm,align=center,fill=blue!5},
+store/.style={draw=green!50,rounded corners,minimum width=34mm,minimum height=16mm,align=center,fill=green!5}]
+\node[box] (scrape) {1. Signal Scraper\\Python + BeautifulSoup};
+\node[box,right=of scrape] (score) {2. Lead Scorer\\Pandas 0--100};
+\node[box,right=of score] (draft) {3. Outreach Engine\\Personalized drafts};
+\node[box,right=of draft] (dashboard) {4. Live Dashboard\\TypeScript + HTML};
+\node[store,below=18mm of score] (repo) {Repo Storage\\data/leads.json};
+\draw[->] (scrape) -- (score);
+\draw[->] (score) -- (draft);
+\draw[->] (draft) -- (dashboard);
+\draw[->] (scrape) |- (repo);
+\draw[->] (score) -- (repo);
+\draw[->] (draft) |- (repo);
+\draw[->] (repo) |- (dashboard);
+\end{tikzpicture}
+\end{center}
+
+GitHub Actions runs the scheduled pipeline; the deploy workflow compiles TypeScript and publishes GitHub Pages.
+
+\section{Repository Structure}
+\begin{verbatim}
+.github/workflows/pipeline.yml
+.github/workflows/deploy.yml
+src/scraper.py
+src/scorer.py
+src/drafter.py
+src/app.ts
+data/leads.json
+docs/essentia_b2b_pipeline_blueprint.tex
+docs/essentia_b2b_pipeline_blueprint.pdf
+index.html
+tsconfig.json
+requirements.txt
+\end{verbatim}
+
+\section{Free-Tier MVP}
+\begin{table}[h]
+\centering
+\begin{tabular}{p{0.22\linewidth}p{0.28\linewidth}p{0.25\linewidth}p{0.12\linewidth}}
+\toprule
+Stage & MVP Tool & Upgrade Path & Cost \\
+\midrule
+Signal collection & requests, BeautifulSoup & Public APIs, Apollo.io & \$0 \\
+Contact enrichment & Public pages, CSV & Apollo.io, Hunter.io & \$0 then paid \\
+Lead scoring & pandas rule engine & Open-source ML scoring & \$0 \\
+Automation & GitHub Actions cron & Same & \$0 \\
+Storage & data/leads.json & SQLite, PostgreSQL, Sheets & \$0 \\
+Dashboard & TypeScript, HTML & Streamlit, Looker Studio & \$0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Deployment}
+\begin{enumerate}
+\item Push the repository to the \texttt{main} branch.
+\item Configure optional API or SMTP secrets in GitHub Actions.
+\item Enable the pipeline workflow on schedule or manual dispatch.
+\item Set GitHub Pages source to GitHub Actions.
+\item The deploy workflow compiles \texttt{src/app.ts} and publishes the dashboard.
+\end{enumerate}
+\end{document}

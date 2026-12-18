@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essentia Lead Intelligence</title>
+  <meta name="description" content="GitHub-native B2B lead generation and analytics dashboard">
+  <style>
+    :root { --ink:#172033; --muted:#697386; --line:#e7ebf2; --paper:#f5f7fb; --navy:#18263f; --green:#17a66a; --blue:#3d67f5; --orange:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--paper); color:var(--ink); }
+    .shell { display:grid; grid-template-columns:230px 1fr; min-height:100vh; }
+    aside { background:var(--navy); color:white; padding:28px 20px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px; }
+    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:10px; background:#5b7cfa; }
+    nav { display:grid; gap:8px; margin-top:38px; }
+    nav a { color:#bdc7da; text-decoration:none; padding:11px 12px; border-radius:8px; font-size:14px; }
+    nav a.active, nav a:hover { background:#263650; color:white; }
+    main { min-width:0; padding:30px 38px 50px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+    h1 { margin:0; font-size:26px; letter-spacing:-.6px; }
+    .sync { color:var(--muted); font-size:13px; }
+    .metrics { display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:22px; }
+    .metric { background:white; border:1px solid var(--line); border-radius:12px; padding:18px; }
+    .metric label { display:block; color:var(--muted); font-size:12px; margin-bottom:8px; }
+    .metric strong { font-size:28px; }
+    .panel { background:white; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+    .panel-header { display:flex; justify-content:space-between; align-items:center; padding:16px 18px; border-bottom:1px solid var(--line); }
+    .panel-header h2 { font-size:16px; margin:0; }
+    .filters { display:flex; gap:8px; }
+    input, select { height:38px; border:1px solid #dce2ec; border-radius:8px; padding:0 11px; background:white; color:var(--ink); }
+    input { width:220px; }
+    table { width:100%; border-collapse:collapse; }
+    th { text-align:left; color:#7b8496; font-size:11px; text-transform:uppercase; letter-spacing:.5px; padding:12px 14px; background:#fafbfc; }
+    td { border-top:1px solid var(--line); padding:12px 14px; font-size:13px; vertical-align:middle; }
+    .company-cell { display:flex; align-items:center; gap:10px; }
+    .company-cell strong { display:block; }
+    .company-cell small { color:var(--muted); }
+    .avatar { width:34px; height:34px; flex:none; display:grid; place-items:center; border-radius:9px; background:#edf1ff; color:#4c66c9; font-weight:800; }
+    .score { display:grid; place-items:center; width:42px; height:42px; border-radius:50%; font-weight:800; }
+    .score.hot { background:#dff6ec; color:#08784b; } .score.warm { background:#fff4d6; color:#9a6500; } .score.cold { background:#edf0f5; color:#677184; }
+    .signals { display:flex; flex-wrap:wrap; gap:5px; }
+    .signals span, .hiring { border-radius:999px; background:#eef2ff; color:#4960a8; padding:4px 7px; font-size:11px; }
+    .hiring { background:#fff0dd; color:#995f18; }
+    .status { text-transform:capitalize; font-size:12px; } .status.new { color:#68758a; } .status.contacted { color:var(--blue); } .status.replied { color:var(--green); }
+    .draft-button { border:0; background:transparent; color:var(--blue); font-weight:700; cursor:pointer; }
+    .muted,.empty { color:var(--muted); }
+    .empty { text-align:center; padding:38px; }
+    .modal { display:none; position:fixed; inset:0; background:rgba(18,28,48,.55); align-items:center; justify-content:center; padding:20px; z-index:20; }
+    .modal.open { display:flex; }
+    .modal-card { width:min(620px,100%); max-height:85vh; overflow:auto; background:white; border-radius:14px; padding:22px; box-shadow:0 20px 60px rgba(12,20,38,.25); }
+    .modal-head { display:flex; justify-content:space-between; align-items:center; }
+    .modal-head button { border:0; background:#edf0f5; width:32px; height:32px; border-radius:50%; cursor:pointer; }
+    .draft-label { color:var(--muted); font-size:12px; margin-top:18px; }
+    #draft-subject { font-weight:800; margin:5px 0 14px; }
+    #draft-body { white-space:pre-wrap; line-height:1.55; background:#f8f9fc; padding:16px; border-radius:8px; }
+    @media (max-width:1050px) { .metrics { grid-template-columns:repeat(3,1fr); } .shell { grid-template-columns:190px 1fr; } main { padding:24px; } }
+    @media (max-width:760px) { .shell { display:block; } aside { display:none; } main { padding:18px 12px; } .topbar { align-items:flex-start; } .metrics { grid-template-columns:repeat(2,1fr); } .panel-header { align-items:flex-start; gap:12px; } .filters { flex-direction:column; } input { width:160px; } table { min-width:850px; } .panel { overflow:auto; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand"><span class="brand-mark">E</span> Essentia</div>
+      <nav><a class="active" href="#">Lead Pipeline</a><a href="#analytics">Analytics</a><a href="#outreach">Outreach</a></nav>
+    </aside>
+    <main>
+      <div class="topbar">
+        <div><h1>Lead Intelligence</h1><p class="sync" id="last-sync">Loading lead data…</p></div>
+      </div>
+      <section class="metrics" id="analytics" aria-label="Pipeline metrics">
+        <article class="metric"><label>Total leads</label><strong id="total-leads">0</strong></article>
+        <article class="metric"><label>Hot leads</label><strong id="hot-leads">0</strong></article>
+        <article class="metric"><label>Outreach sent</label><strong id="sent-count">0</strong></article>
+        <article class="metric"><label>Reply rate</label><strong id="reply-rate">0%</strong></article>
+        <article class="metric"><label>Meetings</label><strong id="meeting-count">0</strong></article>
+      </section>
+      <section class="panel" id="outreach">
+        <header class="panel-header">
+          <h2>Discovered accounts</h2>
+          <div class="filters">
+            <input id="search" type="search" placeholder="Search companies or skills" aria-label="Search leads">
+            <select id="tier-filter" aria-label="Filter score tier">
+              <option value="all">All scores</option>
+              <option value="hot">Hot: 70-100</option>
+              <option value="warm">Warm: 45-69</option>
+              <option value="cold">Cold: 0-44</option>
+            </select>
+          </div>
+        </header>
+        <table>
+          <thead><tr><th>Company</th><th>Score</th><th>Service fit</th><th>Tech signals</th><th>Hiring</th><th>Status</th><th>Outreach</th></tr></thead>
+          <tbody id="lead-table-body"><tr><td colspan="7" class="empty">Loading leads…</td></tr></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <div class="modal" id="draft-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="modal-company"></h2><button id="close-modal" aria-label="Close draft">&times;</button></div>
+      <div class="draft-label">Subject</div><div id="draft-subject"></div>
+      <div class="draft-label">Email draft</div><div id="draft-body"></div>
+    </div>
+  </div>
+  <script type="module" src="./dist/app.js"></script>
+</body>
+</html>

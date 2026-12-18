@@ -1,0 +1,142 @@
+[
+  {
+    "company": "Analytics Vidhya",
+    "domain": "analyticsvidhya.com",
+    "industry": "EdTech",
+    "website": "https://analyticsvidhya.com",
+    "tech_signals": [],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:10:23.319763+00:00",
+    "source": "public_company_pages",
+    "score": 20,
+    "score_reasons": [
+      "Strategic EDTECH fit"
+    ],
+    "service_fit": "Custom SaaS / EdTech Development",
+    "draft": {
+      "subject": "Helping Analytics Vidhya scale with Custom SaaS / EdTech Development",
+      "body": "Hi {first_name},\n\nI've been following Analytics Vidhya's growth, and it looks like custom saas / edtech development may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  },
+  {
+    "company": "Careers360",
+    "domain": "careers360.com",
+    "industry": "EdTech",
+    "website": "https://careers360.com",
+    "tech_signals": [],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:10:23.322359+00:00",
+    "source": "public_company_pages",
+    "score": 20,
+    "score_reasons": [
+      "Strategic EDTECH fit"
+    ],
+    "service_fit": "Custom SaaS / EdTech Development",
+    "draft": {
+      "subject": "Helping Careers360 scale with Custom SaaS / EdTech Development",
+      "body": "Hi {first_name},\n\nI've been following Careers360's growth, and it looks like custom saas / edtech development may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  },
+  {
+    "company": "CodeSee",
+    "domain": "codesee.io",
+    "industry": "SaaS",
+    "website": "https://codesee.io",
+    "tech_signals": [],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:10:23.324818+00:00",
+    "source": "public_company_pages",
+    "score": 20,
+    "score_reasons": [
+      "Strategic SAAS fit"
+    ],
+    "service_fit": "Custom SaaS / EdTech Development",
+    "draft": {
+      "subject": "Helping CodeSee scale with Custom SaaS / EdTech Development",
+      "body": "Hi {first_name},\n\nI've been following CodeSee's growth, and it looks like custom saas / edtech development may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  },
+  {
+    "company": "Dub",
+    "domain": "dub.co",
+    "industry": "SaaS",
+    "website": "https://dub.co",
+    "tech_signals": [],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:10:23.326992+00:00",
+    "source": "public_company_pages",
+    "score": 20,
+    "score_reasons": [
+      "Strategic SAAS fit"
+    ],
+    "service_fit": "Custom SaaS / EdTech Development",
+    "draft": {
+      "subject": "Helping Dub scale with Custom SaaS / EdTech Development",
+      "body": "Hi {first_name},\n\nI've been following Dub's growth, and it looks like custom saas / edtech development may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  },
+  {
+    "company": "Wasp",
+    "domain": "wasp-lang.dev",
+    "industry": "Developer Tools",
+    "website": "https://wasp-lang.dev",
+    "tech_signals": [],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:10:23.329664+00:00",
+    "source": "public_company_pages",
+    "score": 12,
+    "score_reasons": [
+      "Relevant Developer Tools fit"
+    ],
+    "service_fit": "Technical Consulting",
+    "draft": {
+      "subject": "Helping Wasp scale with Technical Consulting",
+      "body": "Hi {first_name},\n\nI've been following Wasp's growth, and it looks like technical consulting may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  }
+]
