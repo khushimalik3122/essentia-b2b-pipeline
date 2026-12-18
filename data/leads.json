@@ -13,49 +13,10 @@
       "python"
     ],
     "hiring_signals": [
-      "DISCOVER Explore the fascinating world of AI with our unlimited Knowledge Library",
-      "Expert Sessions",
-      "Learning Paths",
-      "Explore AI Agents",
-      "AI Accelerator Programs",
-      "GenAI Pinnacle Plus Program",
-      "Hackathons",
-      "Events",
-      "Podcasts",
-      "Newly Launched",
-      "Enroll Now",
-      "Agentic AI Pioneer Program",
-      "GenAI Pinnacle Program",
-      "Certified AI & ML BlackBelt Plus Program",
-      "Mastering RAG - From Foundations to Advanced Systems",
-      "https://www.linkedin.com/posts/bhavik-ramina-161076211_wsu-certified-gen-ai-professional-program-activity-7280493196063776768-rTfl?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
-      "https://www.linkedin.com/posts/veeralakrishna_certified-gen-ai-professional-hari-krishna-activity-7273319287988056065-Pfpo?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
-      "https://www.linkedin.com/posts/saurabhbhardwajofficial_agentic-ai-professional-activity-7354419763126697984-vaN6?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
-      "https://www.linkedin.com/posts/srawan-singh-kushwaha_genai-professional-activity-7376899214259310592-SIPZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
-      "https://www.linkedin.com/posts/sameerpaymode_wsucalifornia-genai-machinelearning-activity-7377375681917136896-H3fy?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
-      "SME - Data Science Gurugram, Haryana",
-      "Data Science Expert Gurugram, Haryana",
-      "AI/ML BlackBelt Program",
-      "Generative AI",
-      "OpenAI Agent SDK",
-      "LLM Applications using Prompt Engineering",
-      "Stability.AI",
-      "Python",
-      "Machine Learning",
-      "Building Data Analyst AI Agent",
-      "Getting started with OpenAI o3-mini",
-      "AI Agents",
-      "Prompt Engineering",
-      "Generative AI Application",
-      "AI Tools",
-      "Encoder Decoder Models",
-      "RAG",
-      "India's Most Futuristic AI Conference Is Back \u2013 Bigger, Sharper, Bolder d : h : m : s Get Details",
-      "GenAI Pinnacle Plus",
-      "Agentic AI Pioneer",
-      "GenAI",
-      "Prompt Engg",
-      "GenAI Tools"
+      "Senior Marketing Manager Gurugram, Haryana",
+      "Senior Business Manager - Enterprise Sales Gurugram, Haryana",
+      "Associate Manager - Inside Sales ( B2B ) Gurugram, Haryana",
+      "Building Data Analyst AI Agent"
     ],
     "decision_makers": [],
     "contact_email": "",
@@ -65,65 +26,19 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:40:11.529851+00:00",
+    "last_updated": "2026-12-18T18:44:39.227479+00:00",
     "source": "public_company_pages",
-    "score": 85,
+    "score": 82,
     "score_reasons": [
       "Primary stack match: ai, aws, data, machine learning, python",
-      "43 relevant hiring signal(s)",
+      "4 relevant hiring signal(s)",
       "Strategic EDTECH fit",
       "Cloud or Python delivery fit"
     ],
     "service_fit": "Data & AI Engineering",
     "draft": {
       "subject": "Helping Analytics Vidhya scale with Data & AI Engineering",
-      "body": "Hi {first_name},\n\nI noticed public hiring signals around discover explore the fascinating world of ai with our unlimited knowledge library, and it looks like data & ai engineering may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
-      "status": "draft_ready"
-    }
-  },
-  {
-    "company": "Wasp",
-    "domain": "wasp-lang.dev",
-    "industry": "Developer Tools",
-    "website": "https://wasp-lang.dev",
-    "tech_signals": [
-      "ai",
-      "aws",
-      "data",
-      "hiring"
-    ],
-    "hiring_signals": [
-      "/docs/features/data/entities",
-      "/docs/features/data/operations/overview",
-      "Scribeist AI writing platform with workspaces for novels, blogs, essays, and notes.",
-      "Searchcraft AI-powered search engine for product teams, with keyword precision plus semantic understanding.",
-      "\u201c Wasp is by far the best for AI coding . The high-level Wasp file keeps me on top of everything. \u201d Marcel Coetzee Founder @ Hireveld",
-      "\u201c If you start with Wasp, 80% of the pains of vibe coding are taken care of for you already. \u201d Kenny Rogers Dev Rel & AI-First Educator",
-      "\u201c Everything just works on the first try , minimal intervention needed for anything. \u201d Hrvoje Pavlinovic Senior Engineer @ Memoato",
-      "\u201c Just using AI would make it harder to sleep at night. With Wasp I feel secure , like I'm not cutting any corners . \u201d Robbie Artress Founder @ PeakMastering",
-      "Company"
-    ],
-    "decision_makers": [],
-    "contact_email": "",
-    "status": "new",
-    "outreach": {
-      "sent": 0,
-      "reply": 0,
-      "meeting": 0
-    },
-    "last_updated": "2026-12-18T18:40:15.394086+00:00",
-    "source": "public_company_pages",
-    "score": 71,
-    "score_reasons": [
-      "Primary stack match: ai, aws, data",
-      "9 relevant hiring signal(s)",
-      "Relevant Developer Tools fit",
-      "Cloud or Python delivery fit"
-    ],
-    "service_fit": "Data & AI Engineering",
-    "draft": {
-      "subject": "Helping Wasp scale with Data & AI Engineering",
-      "body": "Hi {first_name},\n\nI noticed public hiring signals around /docs/features/data/entities, and it looks like data & ai engineering may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "body": "Hi {first_name},\n\nI noticed public hiring signals around senior marketing manager gurugram, haryana, and it looks like data & ai engineering may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
       "status": "draft_ready"
     }
   },
@@ -133,7 +48,6 @@
     "industry": "SaaS",
     "website": "https://dub.co",
     "tech_signals": [
-      "ai",
       "data",
       "python"
     ],
@@ -148,11 +62,11 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:40:14.312249+00:00",
+    "last_updated": "2026-12-18T18:44:42.167563+00:00",
     "source": "public_company_pages",
-    "score": 67,
+    "score": 59,
     "score_reasons": [
-      "Primary stack match: ai, data, python",
+      "Primary stack match: data, python",
       "1 relevant hiring signal(s)",
       "Strategic SAAS fit",
       "Cloud or Python delivery fit"
@@ -161,6 +75,41 @@
     "draft": {
       "subject": "Helping Dub scale with Data & AI Engineering",
       "body": "Hi {first_name},\n\nI noticed public hiring signals around staff software engineer americas | remote apply, and it looks like data & ai engineering may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
+      "status": "draft_ready"
+    }
+  },
+  {
+    "company": "Wasp",
+    "domain": "wasp-lang.dev",
+    "industry": "Developer Tools",
+    "website": "https://wasp-lang.dev",
+    "tech_signals": [
+      "ai",
+      "aws",
+      "data",
+      "hiring"
+    ],
+    "hiring_signals": [],
+    "decision_makers": [],
+    "contact_email": "",
+    "status": "new",
+    "outreach": {
+      "sent": 0,
+      "reply": 0,
+      "meeting": 0
+    },
+    "last_updated": "2026-12-18T18:44:44.469937+00:00",
+    "source": "public_company_pages",
+    "score": 46,
+    "score_reasons": [
+      "Primary stack match: ai, aws, data",
+      "Relevant Developer Tools fit",
+      "Cloud or Python delivery fit"
+    ],
+    "service_fit": "Data & AI Engineering",
+    "draft": {
+      "subject": "Helping Wasp scale with Data & AI Engineering",
+      "body": "Hi {first_name},\n\nI noticed Wasp's public tech footprint around ai, aws, data, and it looks like data & ai engineering may be a timely priority.\n\nAt Essentia.dev, we help early-growth teams ship reliable software and avoid costly technical debt across Python, Elixir, AWS, and data/AI programs.\n\nWould you be open to a free 40-minute technical consultation to compare priorities and identify a practical next step?\n\nBest,\nKhushi Malik\nEssentia.dev",
       "status": "draft_ready"
     }
   },
@@ -179,7 +128,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:40:12.815162+00:00",
+    "last_updated": "2026-12-18T18:44:40.609783+00:00",
     "source": "public_company_pages",
     "score": 20,
     "score_reasons": [
@@ -207,7 +156,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:40:13.061767+00:00",
+    "last_updated": "2026-12-18T18:44:40.871762+00:00",
     "source": "public_company_pages",
     "score": 20,
     "score_reasons": [
