@@ -4,8 +4,59 @@
     "domain": "analyticsvidhya.com",
     "industry": "EdTech",
     "website": "https://analyticsvidhya.com",
-    "tech_signals": [],
-    "hiring_signals": [],
+    "tech_signals": [
+      "ai",
+      "aws",
+      "data",
+      "hiring",
+      "machine learning",
+      "python"
+    ],
+    "hiring_signals": [
+      "DISCOVER Explore the fascinating world of AI with our unlimited Knowledge Library",
+      "Expert Sessions",
+      "Learning Paths",
+      "Explore AI Agents",
+      "AI Accelerator Programs",
+      "GenAI Pinnacle Plus Program",
+      "Hackathons",
+      "Events",
+      "Podcasts",
+      "Newly Launched",
+      "Enroll Now",
+      "Agentic AI Pioneer Program",
+      "GenAI Pinnacle Program",
+      "Certified AI & ML BlackBelt Plus Program",
+      "Mastering RAG - From Foundations to Advanced Systems",
+      "https://www.linkedin.com/posts/bhavik-ramina-161076211_wsu-certified-gen-ai-professional-program-activity-7280493196063776768-rTfl?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
+      "https://www.linkedin.com/posts/veeralakrishna_certified-gen-ai-professional-hari-krishna-activity-7273319287988056065-Pfpo?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
+      "https://www.linkedin.com/posts/saurabhbhardwajofficial_agentic-ai-professional-activity-7354419763126697984-vaN6?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
+      "https://www.linkedin.com/posts/srawan-singh-kushwaha_genai-professional-activity-7376899214259310592-SIPZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
+      "https://www.linkedin.com/posts/sameerpaymode_wsucalifornia-genai-machinelearning-activity-7377375681917136896-H3fy?utm_source=share&utm_medium=member_desktop&rcm=ACoAACzGXK8B3y-S-ZHOLhG8fx_2VEWrOfWyDB4",
+      "SME - Data Science Gurugram, Haryana",
+      "Data Science Expert Gurugram, Haryana",
+      "AI/ML BlackBelt Program",
+      "Generative AI",
+      "OpenAI Agent SDK",
+      "LLM Applications using Prompt Engineering",
+      "Stability.AI",
+      "Python",
+      "Machine Learning",
+      "Building Data Analyst AI Agent",
+      "Getting started with OpenAI o3-mini",
+      "AI Agents",
+      "Prompt Engineering",
+      "Generative AI Application",
+      "AI Tools",
+      "Encoder Decoder Models",
+      "RAG",
+      "India's Most Futuristic AI Conference Is Back \u2013 Bigger, Sharper, Bolder d : h : m : s Get Details",
+      "GenAI Pinnacle Plus",
+      "Agentic AI Pioneer",
+      "GenAI",
+      "Prompt Engg",
+      "GenAI Tools"
+    ],
     "decision_makers": [],
     "contact_email": "",
     "status": "new",
@@ -14,7 +65,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:10:23.319763+00:00",
+    "last_updated": "2026-12-18T18:40:11.529851+00:00",
     "source": "public_company_pages"
   },
   {
@@ -32,7 +83,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:10:23.322359+00:00",
+    "last_updated": "2026-12-18T18:40:12.815162+00:00",
     "source": "public_company_pages"
   },
   {
@@ -50,7 +101,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:10:23.324818+00:00",
+    "last_updated": "2026-12-18T18:40:13.061767+00:00",
     "source": "public_company_pages"
   },
   {
@@ -58,8 +109,14 @@
     "domain": "dub.co",
     "industry": "SaaS",
     "website": "https://dub.co",
-    "tech_signals": [],
-    "hiring_signals": [],
+    "tech_signals": [
+      "ai",
+      "data",
+      "python"
+    ],
+    "hiring_signals": [
+      "Staff Software Engineer Americas | Remote Apply"
+    ],
     "decision_makers": [],
     "contact_email": "",
     "status": "new",
@@ -68,7 +125,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:10:23.326992+00:00",
+    "last_updated": "2026-12-18T18:40:14.312249+00:00",
     "source": "public_company_pages"
   },
   {
@@ -76,8 +133,23 @@
     "domain": "wasp-lang.dev",
     "industry": "Developer Tools",
     "website": "https://wasp-lang.dev",
-    "tech_signals": [],
-    "hiring_signals": [],
+    "tech_signals": [
+      "ai",
+      "aws",
+      "data",
+      "hiring"
+    ],
+    "hiring_signals": [
+      "/docs/features/data/entities",
+      "/docs/features/data/operations/overview",
+      "Scribeist AI writing platform with workspaces for novels, blogs, essays, and notes.",
+      "Searchcraft AI-powered search engine for product teams, with keyword precision plus semantic understanding.",
+      "\u201c Wasp is by far the best for AI coding . The high-level Wasp file keeps me on top of everything. \u201d Marcel Coetzee Founder @ Hireveld",
+      "\u201c If you start with Wasp, 80% of the pains of vibe coding are taken care of for you already. \u201d Kenny Rogers Dev Rel & AI-First Educator",
+      "\u201c Everything just works on the first try , minimal intervention needed for anything. \u201d Hrvoje Pavlinovic Senior Engineer @ Memoato",
+      "\u201c Just using AI would make it harder to sleep at night. With Wasp I feel secure , like I'm not cutting any corners . \u201d Robbie Artress Founder @ PeakMastering",
+      "Company"
+    ],
     "decision_makers": [],
     "contact_email": "",
     "status": "new",
@@ -86,7 +158,7 @@
       "reply": 0,
       "meeting": 0
     },
-    "last_updated": "2026-12-18T18:10:23.329664+00:00",
+    "last_updated": "2026-12-18T18:40:15.394086+00:00",
     "source": "public_company_pages"
   }
 ]
