@@ -49,10 +49,11 @@ CAREER_PATH_PATTERN = re.compile(
     re.IGNORECASE,
 )
 ROLE_TITLE_PATTERN = re.compile(
-    r"\b(?:software|frontend|front-end|backend|back-end|full[- ]stack|data|"
+    r"\b(?:(?:senior|staff|lead|principal|junior|associate)\s+)?"
+    r"(?:software|frontend|front-end|backend|back-end|full[- ]stack|data|"
     r"machine learning|ml|devops|cloud|platform|site reliability|security|qa|"
-    r"test|product)?\s*(?:engineer|developer|scientist|analyst|architect|"
-    r"administrator|manager|specialist|recruiter|designer)\b",
+    r"test)\s+(?:engineer|developer|scientist|analyst|architect|administrator|"
+    r"specialist)\b|\bproduct manager\b",
     re.IGNORECASE,
 )
 ATS_HOST_PATTERN = re.compile(

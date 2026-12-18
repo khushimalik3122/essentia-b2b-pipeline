@@ -19,6 +19,7 @@ class ScraperTests(unittest.TestCase):
     def test_only_extracts_roles_from_career_pages(self):
         html = """
         <a href="/jobs/staff-software-engineer">Staff Software Engineer — Apply</a>
+        <a href="/jobs/marketing-manager">Senior Marketing Manager</a>
         <a href="/docs/ai">AI writing platform</a>
         """
 
